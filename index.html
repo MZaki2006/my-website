@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Zaki — Software Engineer</title>
+  <meta name="description" content="Mohamed Zaki Bakry Ali ElSayed — Software Engineer. Portfolio & CV." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;800&family=JetBrains+Mono:wght@400;500&family=Reem+Kufi:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader__code mono" id="loaderText"></div>
+    <div class="loader__bar"><span></span></div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <!-- Nav -->
+  <header class="nav">
+    <a href="#top" class="nav__logo">MZ<span>.</span></a>
+    <nav class="nav__links mono">
+      <a href="#about">01/About</a>
+      <a href="#skills">02/Stack</a>
+      <a href="#work">03/Work</a>
+      <a href="#journey">04/Journey</a>
+      <a href="#contact">05/Contact</a>
+    </nav>
+    <div class="nav__status mono"><span class="dot"></span> Available for work</div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__meta mono reveal">
+        <span>[ Portfolio — <span id="year"></span> ]</span>
+        <span>Egypt <span id="clock"></span></span>
+      </div>
+
+      <div class="hero__layout">
+        <div class="hero__left">
+          <h1 class="hero__title">
+            <span class="line"><span class="word">Mohamed</span></span>
+            <span class="line"><span class="word italic serif">Zaki</span> <span class="word dim">Bakry</span></span>
+            <span class="line"><span class="word">Ali</span> <span class="word italic serif">ElSayed</span></span>
+          </h1>
+
+          <div class="hero__info">
+            <p class="ar reveal" dir="rtl">محمد زكي بكري علي السيد</p>
+            <p class="hero__role reveal">
+              <span class="mono">&gt; role:</span>
+              <span class="typed" id="typed"></span><span class="caret">_</span>
+            </p>
+            <p class="hero__lead reveal">
+              I write software that is <em class="serif">clean</em>, <em class="serif">fast</em> and built to last —
+              turning ideas into products people actually enjoy using.
+            </p>
+            <div class="hero__cta reveal">
+              <a href="#work" class="btn btn--solid magnetic">See my work</a>
+              <a href="#contact" class="btn magnetic">Get in touch ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__portrait reveal">
+          <img src="assets/portrait-bw.jpg" alt="Portrait of Mohamed Zaki" />
+          <div class="hero__portrait-tag mono">IMG_001 — B/W</div>
+        </div>
+      </div>
+
+      <div class="scroll-hint mono">scroll ↓</div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Software Engineer</span><span>✦</span>
+        <span class="serif italic">Problem Solver</span><span>✦</span>
+        <span>Full-Stack Developer</span><span>✦</span>
+        <span class="serif italic">Clean Code</span><span>✦</span>
+        <span>Software Engineer</span><span>✦</span>
+        <span class="serif italic">Problem Solver</span><span>✦</span>
+        <span>Full-Stack Developer</span><span>✦</span>
+        <span class="serif italic">Clean Code</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="section__label mono">(01) — About</div>
+      <div class="about__body">
+        <p class="about__big reveal">
+          Hi, I'm <strong>Mohamed</strong> — a software engineer who believes great code is
+          <span class="serif italic">invisible</span>: it just works, scales quietly, and makes
+          people's lives a little easier.
+        </p>
+        <div class="about__cols">
+          <p class="reveal">
+            I enjoy the whole journey of building software — from understanding the problem and designing
+            the architecture, to shipping polished interfaces and maintainable back-ends.
+          </p>
+          <p class="reveal">
+            When I'm not coding, I'm learning something new, exploring design, or near the sea
+            recharging for the next build. <span class="mono">[edit me]</span>
+          </p>
+        </div>
+        <div class="stats">
+          <div class="stat reveal"><span class="stat__num" data-count="3">0</span><span class="stat__plus">+</span><span class="stat__label mono">Years coding</span></div>
+          <div class="stat reveal"><span class="stat__num" data-count="15">0</span><span class="stat__plus">+</span><span class="stat__label mono">Projects built</span></div>
+          <div class="stat reveal"><span class="stat__num" data-count="10">0</span><span class="stat__plus">+</span><span class="stat__label mono">Technologies</span></div>
+          <div class="stat reveal"><span class="stat__num" data-count="1000">0</span><span class="stat__plus">+</span><span class="stat__label mono">Cups of coffee</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="section__label mono">(02) — Stack</div>
+      <h2 class="section__title reveal">Tools of the <span class="serif italic">trade</span></h2>
+
+      <div class="skills__grid">
+        <div class="skill-card reveal">
+          <div class="skill-card__head mono"><span>01</span><span>Languages</span></div>
+          <ul><li>C++</li><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>Java</li><li>SQL</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-card__head mono"><span>02</span><span>Front-End</span></div>
+          <ul><li>React</li><li>Next.js</li><li>HTML / CSS</li><li>Tailwind</li><li>Responsive UI</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-card__head mono"><span>03</span><span>Back-End</span></div>
+          <ul><li>Node.js</li><li>Express</li><li>REST APIs</li><li>PostgreSQL</li><li>MongoDB</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <div class="skill-card__head mono"><span>04</span><span>Core & Tools</span></div>
+          <ul><li>Data Structures</li><li>Algorithms</li><li>OOP</li><li>Git / GitHub</li><li>Linux</li><li>Docker</li></ul>
+        </div>
+      </div>
+      <p class="note mono">* placeholder stack — tell me yours and I'll update it.</p>
+    </section>
+
+    <!-- WORK -->
+    <section class="section work" id="work">
+      <div class="section__label mono">(03) — Selected Work</div>
+      <h2 class="section__title reveal">Things I've <span class="serif italic">built</span></h2>
+
+      <div class="projects" id="projects">
+        <a href="#" class="project reveal" data-img="01">
+          <span class="project__num mono">01</span>
+          <span class="project__name">Project Alpha</span>
+          <span class="project__desc">Full-stack web app — placeholder description.</span>
+          <span class="project__tags mono">React · Node · MongoDB</span>
+          <span class="project__arrow">↗</span>
+        </a>
+        <a href="#" class="project reveal" data-img="02">
+          <span class="project__num mono">02</span>
+          <span class="project__name">Project <span class="serif italic">Beta</span></span>
+          <span class="project__desc">Mobile-first dashboard — placeholder description.</span>
+          <span class="project__tags mono">Next.js · Tailwind</span>
+          <span class="project__arrow">↗</span>
+        </a>
+        <a href="#" class="project reveal" data-img="03">
+          <span class="project__num mono">03</span>
+          <span class="project__name">Project Gamma</span>
+          <span class="project__desc">REST API & microservice — placeholder description.</span>
+          <span class="project__tags mono">Python · FastAPI · Docker</span>
+          <span class="project__arrow">↗</span>
+        </a>
+        <a href="#" class="project reveal" data-img="04">
+          <span class="project__num mono">04</span>
+          <span class="project__name">Project <span class="serif italic">Delta</span></span>
+          <span class="project__desc">Algorithm visualizer — placeholder description.</span>
+          <span class="project__tags mono">C++ · JavaScript</span>
+          <span class="project__arrow">↗</span>
+        </a>
+      </div>
+
+      <!-- floating preview that follows cursor on hover -->
+      <div class="project-preview" id="preview" aria-hidden="true">
+        <div class="project-preview__inner mono" id="previewText">PROJECT_01<br/>preview coming soon</div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section journey" id="journey">
+      <div class="section__label mono">(04) — Journey</div>
+      <h2 class="section__title reveal">Experience & <span class="serif italic">education</span></h2>
+
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-item__date mono">2025 — Present</div>
+          <div class="tl-item__body">
+            <h3>Software Engineer <span class="serif italic">@ Company</span></h3>
+            <p>Placeholder — describe your role, impact and technologies used.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-item__date mono">2024</div>
+          <div class="tl-item__body">
+            <h3>Software Engineering Intern <span class="serif italic">@ Company</span></h3>
+            <p>Placeholder — what you built and learned during the internship.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-item__date mono">20XX — 20XX</div>
+          <div class="tl-item__body">
+            <h3>B.Sc. Software Engineering <span class="serif italic">@ University</span></h3>
+            <p>Placeholder — faculty, GPA, graduation project, relevant courses.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="section__label mono">(05) — Contact</div>
+      <p class="contact__pre mono reveal">Have an idea? Let's build it.</p>
+      <a href="mailto:your.email@example.com" class="contact__big reveal magnetic">
+        Let's <span class="serif italic">talk</span> ↗
+      </a>
+      <div class="contact__links mono">
+        <a href="mailto:your.email@example.com">Email</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" >Download CV</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year2"></span> Mohamed Zaki Bakry Ali ElSayed</span>
+    <span>Designed & built in black and white.</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
